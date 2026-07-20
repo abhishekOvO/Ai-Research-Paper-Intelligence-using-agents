@@ -277,4 +277,4 @@ print(report)
 
 ## 🙋 Author
 
-Built by **Singaram Hemalatha** — Coding Blocks Internship, Projects 2 & 3.
+Built by **Abhishek** — Coding Blocks Internship, Projects 2 & 3.
